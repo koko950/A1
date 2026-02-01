@@ -1,0 +1,8 @@
+# Compiled binaries
+mysh
+*.o
+*.out
+
+# Backup files
+*~
+
